@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Control de Agua</title>
+  <style>
+    :root {
+      --primary: #0284C7;
+      --accent: #06B6D4;
+      --bg: #F0F7FF;
+      --surface: #FFFFFF;
+      --stroke: #DCE8F5;
+      --text: #0F172A;
+      --muted: #475569;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1220;
+        --surface: #131E32;
+        --stroke: #1F304D;
+        --text: #F1F5F9;
+        --muted: #94A3B8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #FFFFFF;
+      padding: 44px 20px 36px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    header p { margin: 0; opacity: 0.92; font-size: 0.98rem; }
+    main {
+      max-width: 780px;
+      margin: -22px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 30px rgba(2, 132, 199, 0.08);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.22rem;
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    h2:first-of-type { margin-top: 0; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    ul { padding-left: 20px; }
+    .pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .notice {
+      background: rgba(2, 132, 199, 0.08);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 22px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="pill">com.sosamau360.controldeagua</span>
+    <h1>Política de Privacidad</h1>
+    <p>Control de Agua · Última actualización: diciembre de 2026</p>
+  </header>
+
+  <main>
+    <article class="card">
+      <h2>1. Resumen de privacidad</h2>
+      <p>
+        <strong>Control de Agua</strong> está diseñada bajo el principio de privacidad local por defecto.
+        La aplicación <strong>no recopila, vende ni comparte datos personales</strong>, no requiere registro
+        ni cuentas de usuario, no muestra publicidad y no utiliza rastreadores ni analítica de terceros.
+      </p>
+
+      <h2>2. Almacenamiento local de tus datos</h2>
+      <p>
+        Toda la información que ingresas en la aplicación —registros de bebidas, metas diarias,
+        peso corporal, nivel de actividad, preferencias de recordatorios y tema visual— se guarda
+        exclusivamente en una base de datos SQLite local dentro de tu dispositivo.
+      </p>
+      <p>
+        Puedes exportar una copia de seguridad en formato JSON o CSV, restaurarla cuando quieras o
+        eliminar tus datos por completo desinstalando la aplicación o borrando su almacenamiento desde
+        los ajustes del sistema.
+      </p>
+
+      <h2>3. Consulta opcional del clima por ciudad (sin GPS)</h2>
+      <p>
+        Control de Agua <strong>no solicita ni utiliza permisos de ubicación GPS</strong>. Solo si decides
+        escribir manualmente el nombre de una ciudad y pulsar el botón <em>Consultar</em> en Configuración,
+        la aplicación envía ese texto a los servicios públicos
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (y como respaldo a
+        <a href="https://wttr.in/" target="_blank" rel="noopener">wttr.in</a>) únicamente para obtener la
+        temperatura actual y máxima del día y sugerir si el clima es <em>Templado</em> o <em>Caluroso</em>.
+        No se transmiten identificadores personales ni datos de salud.
+      </p>
+
+      <h2>4. Permisos del dispositivo</h2>
+      <ul>
+        <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>) y vibración (<code>VIBRATE</code>):</strong> para mostrar los recordatorios locales de hidratación que tú configuras.</li>
+        <li><strong>Inicio del sistema (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> para reprogramar tus recordatorios locales y actualizar el widget después de reiniciar el teléfono.</li>
+        <li><strong>Internet y estado de red (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> usados únicamente cuando solicitas consultar la temperatura de una ciudad.</li>
+      </ul>
+
+      <h2>5. Privacidad de menores</h2>
+      <p>
+        La aplicación no recopila información personal de usuarios de ninguna edad, incluidos menores de 13 años.
+      </p>
+
+      <h2>6. Cambios en esta política</h2>
+      <p>
+        Si en futuras versiones se incorporaran funciones que modifiquen el tratamiento de datos, esta página
+        será actualizada antes de publicar dichos cambios en Google Play Store.
+      </p>
+
+      <h2>7. Contacto</h2>
+      <p>
+        Si tienes preguntas sobre esta Política de Privacidad o sobre la aplicación, puedes escribir a través
+        del repositorio oficial del desarrollador (<strong>sosamau360</strong>) o mediante el correo de soporte
+        publicado en la ficha de Google Play Store.
+      </p>
+
+      <div class="notice">
+        <strong>Aviso de bienestar:</strong> Control de Agua es una herramienta de seguimiento de hábitos y
+        bienestar personal. No es un dispositivo médico ni sustituye el consejo, diagnóstico o tratamiento
+        de un profesional de la salud.
+      </div>
+    </article>
+
+    <footer>
+      <p><a href="index.html">Volver a Control de Agua</a></p>
+    </footer>
+  </main>
+</body>
+</html>

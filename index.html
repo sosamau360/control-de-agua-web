@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Control de Agua — Hidratación diaria simple y privada</title>
+  <style>
+    :root {
+      --primary: #0284C7;
+      --accent: #06B6D4;
+      --bg: #F0F7FF;
+      --surface: #FFFFFF;
+      --stroke: #DCE8F5;
+      --text: #0F172A;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #FFFFFF;
+      padding: 56px 20px;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: 2.3rem; }
+    .hero p { margin: 0 auto 24px; max-width: 560px; opacity: 0.94; font-size: 1.08rem; }
+    .btn {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+    }
+    main {
+      max-width: 820px;
+      margin: 32px auto 48px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--primary); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    footer {
+      text-align: center;
+      padding: 16px 20px 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--primary); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Control de Agua</h1>
+    <p>Registra agua, mate, té y café con factor real de hidratación, recordatorios inteligentes, widget Android y 100 % privacidad local.</p>
+    <a class="btn" href="privacy-policy.html">Ver Política de Privacidad</a>
+  </section>
+
+  <main>
+    <div class="card">
+      <h2>Bebidas con hidratación real</h2>
+      <p>Calcula tu hidratación efectiva combinando agua, mate, té, café, leche, jugos e isotónicas.</p>
+    </div>
+    <div class="card">
+      <h2>Recordatorios y silencio nocturno</h2>
+      <p>Alertas por intervalo o en horarios fijos que respetan tu descanso y se pausan al cumplir tu meta.</p>
+    </div>
+    <div class="card">
+      <h2>Privada y sin anuncios</h2>
+      <p>Todo permanece en tu teléfono en SQLite con exportación a JSON y CSV, sin GPS ni rastreadores.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Control de Agua · <code>com.sosamau360.controldeagua</code> · <a href="privacy-policy.html">Política de Privacidad</a></p>
+  </footer>
+</body>
+</html>
